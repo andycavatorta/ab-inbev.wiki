@@ -6,6 +6,6 @@ Timeline
 
 ## Timeline
 
-The latest snapshot of the project Gantt chart can be found here. 
+The latest snapshot of the project Gantt chart can be found [here](https://instagantt.com/shared/58f93065eda9554f60297f35).   
 Email Jenn with any questions about timelines.
 
